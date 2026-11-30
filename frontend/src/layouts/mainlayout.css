@@ -1,0 +1,256 @@
+
+/* ===== NAVBAR ===== */
+
+.app-container {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-rows: 72px minmax(0, 1fr);
+  height: 100vh;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.top-navbar {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  height: 72px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #090c19;
+  border-bottom: 1px solid #25243c;
+}
+
+.navbar-logo {
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.navbar-logo span {
+  background: linear-gradient(120deg, #818cf8, #e879f9);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.nav-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(360px, 40%);
+  padding: 11px 15px;
+  color: #a5a3bd;
+  background: #111629;
+  border: 1px solid #302b4c;
+  border-radius: 30px;
+}
+
+.nav-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 13px;
+}
+
+.nav-search input::placeholder {
+  color: #85839b;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-icon-btn,
+.navbar-ai-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 15px;
+  color: white;
+  border: 1px solid #373052;
+  border-radius: 12px;
+  background: #17152a;
+}
+
+.navbar-icon-btn:hover,
+.navbar-ai-btn:hover {
+  border-color: #a855f7;
+}
+
+.navbar-ai-btn {
+  background: linear-gradient(120deg, #4f46e5, #a21caf);
+  border: none;
+  font-weight: 600;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 17px;
+  min-height: 0;
+  height: 100%;
+  overflow-y: auto;
+  background: #0b0e1b;
+  border-right: 1px solid #25243c;
+}
+
+.sidebar-heading {
+  padding: 5px 13px 20px;
+  color: #85839b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 13px 14px;
+  color: #b9b6ca;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 11px;
+  transition: 0.2s ease;
+}
+
+.side-link:hover {
+  color: #ffffff;
+  background: #19172b;
+}
+
+.side-link.active {
+  color: #ffffff;
+  background: linear-gradient(
+    110deg,
+    rgba(99, 102, 241, 0.22),
+    rgba(192, 38, 211, 0.16)
+  );
+  border-left: 3px solid #a855f7;
+}
+
+.side-link.active svg {
+  color: #c084fc;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px;
+  color: #aaa6bb;
+  background: transparent;
+  border: 1px solid #302b42;
+  border-radius: 11px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  color: #ffffff;
+  background: #211629;
+  border-color: #a855f7;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.page-content {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+  min-height: 0;
+  padding: 28px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #080b16;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+  .app-container {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+
+  .top-navbar {
+    padding: 0 15px;
+    gap: 10px;
+  }
+
+  .navbar-logo {
+    font-size: 19px;
+  }
+
+  .sidebar {
+    padding: 20px 8px;
+  }
+
+  .side-link {
+    justify-content: center;
+    padding: 13px 5px;
+  }
+
+  .side-link span,
+  .sidebar-heading,
+  .logout-btn span {
+    display: none;
+  }
+
+  .sidebar-nav {
+    align-items: center;
+  }
+
+  .logout-btn {
+    justify-content: center;
+  }
+
+  .page-content {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-search {
+    width: 42%;
+  }
+
+  .navbar-ai-btn span {
+    display: none;
+  }
+
+  .navbar-ai-btn {
+    padding: 11px;
+  }
+
+  .navbar-icon-btn {
+    display: none;
+  }
+}

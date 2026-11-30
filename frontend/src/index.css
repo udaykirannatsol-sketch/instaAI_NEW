@@ -1,0 +1,120 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #080b16;
+  color: #f8fafc;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: #9333ea;
+  color: white;
+}
+
+/* Light appearance for the app's shared surfaces and controls. */
+.light-theme {
+  min-height: 100vh;
+  color: #1f2937;
+  background: #f5f6fa;
+}
+
+.light-theme body,
+body:has(.light-theme) {
+  color: #1f2937;
+  background: #f5f6fa;
+}
+
+.light-theme .page-shell,
+.light-theme .settings-option,
+.light-theme .settings-group h2,
+.light-theme .settings-theme,
+.light-theme .settings-top-heading,
+.light-theme .settings-detail,
+.light-theme .page-panel {
+  color: #1f2937;
+}
+
+.light-theme .settings-top-heading,
+.light-theme .page-heading,
+.light-theme .page-panel,
+.light-theme .settings-group,
+.light-theme .settings-option {
+  background: #fff;
+  border-color: #e5e7eb;
+  box-shadow: 0 8px 24px rgba(31, 41, 55, .05);
+}
+
+.light-theme .settings-option span,
+.light-theme .settings-toggle-detail strong,
+.light-theme .settings-info-detail,
+.light-theme .settings-field,
+.light-theme .page-heading h1 {
+  color: #1f2937;
+}
+
+.light-theme .settings-option em,
+.light-theme .settings-top-heading p,
+.light-theme .settings-field > span,
+.light-theme .settings-field > label,
+.light-theme .settings-toggle-detail p,
+.light-theme .settings-info-detail p {
+  color: #64748b;
+}
+
+.light-theme .settings-option:hover { background: #f8fafc; }
+.light-theme .settings-field select,
+.light-theme .settings-field textarea,
+.light-theme input,
+.light-theme textarea {
+  color: #1f2937;
+  background: #fff;
+  border-color: #d1d5db;
+}
+
+.light-theme .app-container { background: #f5f6fa; }
+.light-theme .top-navbar,
+.light-theme .sidebar {
+  color: #1f2937;
+  background: #fff;
+  border-color: #e5e7eb;
+}
+.light-theme .navbar-logo,
+.light-theme .sidebar a,
+.light-theme .sidebar button { color: #334155; }
+.light-theme .nav-search,
+.light-theme .nav-search input,
+.light-theme .chat-area,
+.light-theme .ai-messages,
+.light-theme .search-bar {
+  color: #334155;
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+.light-theme .nav-search input::placeholder { color: #94a3b8; }
